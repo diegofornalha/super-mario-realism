@@ -1,0 +1,35 @@
+{
+  "produto": "meu-bot-mario-realism",
+  "modulos": [{
+    "id": "mario-realism",
+    "rotulo": "Super Mario Realism",
+    "descricao": "Jogo de plataforma em 3D, alternativa ao jogo da cobrinha: três fases, clima que muda e a luta na ponte do Krag-Bowser. Abre numa aba do meu-bot e roda sem internet. Projeto de fã, não oficial e não comercial.",
+    "versao": "0.1.0",
+    "pasta": "mario",
+    "instalar": "instalar.sh",
+    "desinstalar": "desinstalar.sh",
+    "testar": "testar.sh",
+    "categoria": "Jogos",
+    "pagina": { "rotulo": "Mario Realism", "porta": 8895, "caminho": "/" },
+    "guia": {
+      "paraQue": "Uma pausa sem sair do meu-bot: recupere os três Conduit Cores e derrube a ponte do Krag-Bowser.",
+      "cuidados": [
+        "Projeto de fã, sem ligação com a Nintendo e só para uso pessoal: não distribua nem venda junto com o meu-bot.",
+        "O jogo não guarda o progresso: fechar a aba recomeça do início.",
+        "Ele usa bastante a placa de vídeo. Se ficar lento, aperte F2 (Realism Lab) e escolha Medium."
+      ],
+      "texto": [
+        "Andar: A e D, ou as setas para os lados. Afastar-se da câmera ou voltar: W e S. Correr: Shift. Pular: Espaço (segure para pular mais alto).",
+        "Mortal para trás: seta para baixo + Espaço, parado. Salto longo: o mesmo, correndo. Pancada no chão: seta para baixo no ar.",
+        "Atirar: F, ou clique no alvo. Girar a câmera: arraste com o botão direito. Mudar o enquadramento: C. Pausar: P ou Esc."
+      ],
+      "completo": "https://github.com/diegofornalha/super-mario-realism"
+    },
+    "passos": [
+      { "id": "ligar", "titulo": "Ligue o módulo", "texto": "O instalador copia o jogo e sobe a página dele, só nesta máquina.", "conclui": "ligado" },
+      { "id": "testar", "titulo": "Teste a conexão", "texto": "O teste confere se a página do jogo responde.", "conclui": "testado" },
+      { "id": "jogar", "titulo": "Abra a página e jogue", "texto": "Clique dentro do jogo para o teclado valer nele.", "conclui": "manual", "botao": "Joguei" }
+    ],
+    "requisitos": ["Node 20 ou mais novo na máquina", "WebGL 2 no computador em que o app está aberto"]
+  }]
+}
