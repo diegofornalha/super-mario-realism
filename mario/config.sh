@@ -1,6 +1,6 @@
 # O que os scripts do módulo dividem. O ID e a PORTA são os do modulos.json (tests/modulo.test.mjs confere que batem).
 ID=mario-realism
-PORTA=${PORTA_DE_TESTE:-8895}
+PORTA=${PORTA_DE_TESTE:-8898}
 
 porta_aberta() { node -e 'require("net").connect(+process.argv[1],"127.0.0.1").on("connect",()=>process.exit(0)).on("error",()=>process.exit(1))' "$PORTA" 2>/dev/null; }
 # Para o serviço: primeiro o vigia (que subiria a página de novo), depois espera a porta soltar.

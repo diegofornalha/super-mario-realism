@@ -1,6 +1,6 @@
 {
   "name": "meu-bot-mario-realism",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Super Mario Realism como módulo do meu-bot (também roda sozinho).",
   "private": true,
   "type": "module",

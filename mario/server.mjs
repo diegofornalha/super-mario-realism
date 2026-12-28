@@ -1,11 +1,11 @@
 // Página do módulo mario-realism (contrato do modulos.json do meu-bot), só em 127.0.0.1. Serve um arquivo: o jogo.
 //   pelo meu-bot: o instalar.sh sobe com MODULO_PAGINA_TOKEN (arquivo com o token) e PORTA
-//   sozinho:      node mario/server.mjs   →  http://127.0.0.1:8895
+//   sozinho:      node mario/server.mjs   →  http://127.0.0.1:8898
 import http from 'node:http'; import fs from 'node:fs'; import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const JOGO = fileURLToPath(new URL('./ui/index.html', import.meta.url));
-const PORTA = Number(process.env.PORTA || 8895);
+const PORTA = Number(process.env.PORTA || 8898);
 const TOKEN_ARQ = process.env.MODULO_PAGINA_TOKEN || '';
 // O jogo é um HTML com script e estilo embutidos e não busca nada: a CSP deixa só isso e fecha a rede.
 const CSP = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'";
