@@ -50,7 +50,7 @@ An unofficial, non-commercial fan project. Not affiliated with or endorsed by Ni
 Este fork traz o jogo no formato de módulo do meu-bot. No app: **Módulos › Meus módulos**, cole `https://github.com/diegofornalha/super-mario-realism`, instale e abra a página "Mario Realism".
 
 - `modulos.json`: a ficha do módulo. `mario/`: o que vai para a máquina (instalador, página e o jogo).
-- Sem o app: `node mario/server.mjs` e abra `http://127.0.0.1:8895`.
+- Sem o app: `node mario/server.mjs` e abra `http://127.0.0.1:8898`.
 - Testes: `npm test`.
 - Atualizar do original: `git fetch upstream && git merge upstream/main && cp index.html mario/ui/index.html`, e suba a versão no `modulos.json` e no `package.json`.
 
